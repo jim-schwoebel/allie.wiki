@@ -64,29 +64,6 @@ There are 6 potential training script settings (customized in the 'settings.json
 
 Note some of the deep learning autoML techniques can take days for optimization, and there are compromises in accuracy vs. speed in training.
 
-## Actively working on (in future)
-
-### model training 
-* '[adanet](https://github.com/tensorflow/adanet)' - Google's AutoML framework in tensorflow (https://github.com/tensorflow/adanet).
-* '[alphapy](https://alphapy.readthedocs.io/en/latest/user_guide/pipelines.html#model-object-creation)' - keras, scikit-learn, xgboost - highly customizable setttings for data science pipelines and feature selection. 
-* '[BTB](https://github.com/HDI-Project/BTB)' - BTB for hyperparameter tuning
-* '[Hyperband-scikitlearn](https://github.com/thuijskens/scikit-hyperband)' - implements a class HyperbandSearchCV that works exactly as GridSearchCV and RandomizedSearchCV from scikit-learn do, except that it runs the hyperband algorithm under the hood.
-* '[python-sherpa](https://github.com/sherpa-ai/sherpa)' - sherpa bayesian hyperparameter optimization
-* '[imbalance-learn](https://pypi.org/project/imbalanced-learn/)' - imbalance learn different ML techniques.
-* Add in RFE (https://www.scikit-yb.org/en/latest/_modules/yellowbrick/features/rfecv.html) and hyperparameter optimization to scsr with hyperopt-sklearn (https://github.com/hyperopt/hyperopt-sklearn). 
-* Ludwig (features) - need to be able to featurize according to image - path to image and text types - transcripts
-* Add in video and image augmentation scripts via Google and others.
-
-### Other stuff 
-* [PocketFlow](https://github.com/Tencent/PocketFlow) - allow for ludwig model compression.
-
-### Data modeling tutorials (Readmes)
-* Audio file training example
-* Text file training example 
-* Image file training example
-* Video file training example 
-* CSV file training example
-
 ## Additional documentation
 * [Keras compression](https://github.com/DwangoMediaVillage/keras_compressor)
 * [Ludwig](https://uber.github.io/ludwig/examples/#time-series-forecasting)
