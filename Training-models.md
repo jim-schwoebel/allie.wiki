@@ -1,6 +1,6 @@
 ## Training scripts 
 
-Quickly train according to the default_training_script using model.py.
+After you collect, clean, and augment your data, you now can train a machine learning model with using model.py script.
 
 ![](https://github.com/jim-schwoebel/Allie/blob/master/training/helpers/train.gif)
 
