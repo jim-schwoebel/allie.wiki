@@ -5,7 +5,7 @@ Here are some things that Allie can do:
 - featurize files and export data in .CSV format
 - transform features (via scikit-learn preprocessing techniques)
 - create visualizations from featurized datasets
-- train machine learning models (vi 20+ AutoML training scripts)
+- train machine learning models (via 20+ training scripts)
 - make predictions from machine learning models
 - prepare compressed machine learning models for deployment 
 
