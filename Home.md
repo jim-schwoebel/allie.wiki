@@ -10,5 +10,3 @@ Here are some things that Allie can do:
 - prepare compressed machine learning models for deployment (including repositories with readmes)
 
 ![](https://media.giphy.com/media/20NLMBm0BkUOwNljwv/giphy.gif)
-
-You can read more about Allie in the [wiki documentation](https://github.com/jim-schwoebel/allie/wiki).
